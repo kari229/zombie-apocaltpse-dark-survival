@@ -1,0 +1,6 @@
+{
+  "name": "Zombie Apocalypse: Dark Survival",
+  "description": "A 3D cartoon-style horror zombie survival third-person shooter across 10 progressively intense levels with upgradable weapons and a final boss battle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
